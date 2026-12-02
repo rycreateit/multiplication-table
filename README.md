@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Multiplication Table
 A C++ console application that generates a 12 × 12 multiplication table using nested for loops.
 
@@ -23,6 +22,3 @@ For Windows:
 ```powershell
 .\multiplication-table.exe
 ```
-=======
-# multiplication-table
->>>>>>> 18276207c607209433a809d081476496c83fcfb2
