@@ -1,0 +1,12 @@
+# Compiled executables
+*.exe
+*.out
+*.o
+*.obj
+
+# Build directories
+build/
+
+# IDE settings
+.vscode/
+.idea/
