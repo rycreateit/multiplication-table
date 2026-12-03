@@ -1,4 +1,4 @@
-# Multiplication Table
+# Nested Loops Multiplication Table
 A C++ console application that generates a 12 × 12 multiplication table using nested for loops.
 
 ## Features
