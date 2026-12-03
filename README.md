@@ -14,11 +14,11 @@ A C++ console application that generates a 12 × 12 multiplication table using n
 ## Compilation
 Compile the program using:
 ```bash
-g++ -std=c++17 -Wall -Wextra -Wpedantic multiplication-table.cpp -o multiplication-table
+g++ -std=c++17 -Wall -Wextra -Wpedantic nested-loops-mult-table.cpp -o nested-loops-mult-table
 ```
 
 ## Execution
 For Windows:
 ```powershell
-.\multiplication-table.exe
+.\nested-loops-mult-table.exe
 ```

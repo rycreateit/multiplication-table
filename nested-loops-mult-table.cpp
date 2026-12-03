@@ -2,7 +2,7 @@
 #include <iomanip>
 
 int main() {
-    constexpr int TABLE_SIZE = 12;
+    constexpr int TABLE_SIZE = 10;
 
     std::cout << "\n\tMULTIPLICATION TABLE\n\n";
 
